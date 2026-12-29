@@ -6,7 +6,7 @@ I'm a passionate **Back-End Developer** who loves software engineering. My inter
 
 ## Currently Working On
 
-### **[Budgy](https://github.com/Yoannmont/budgy)**: A web application for to better manage their budget and payment deadlines.
+### **Budgy**: A web application for to better manage their budget and payment deadlines.
 
 ![budgy_preview](budgy_preview.png)
 
@@ -23,8 +23,7 @@ I'm constantly learning and seeking new challenges. Here are a few things I'm cu
 
 ![gserv_preview](gserv.png)
 
-### [Destiny 2 Guessr](https://github.com/Yoannmont/Destiny-2-guessr): A web application dedicated to the universe and equipment of the Destiny 2 game, developed by Bungie. This project combines my passion for gaming with my skills in web development and data analysis.<br/><br/>
-You can check it on [d2guessr.netlify.app](https://d2guessr.netlify.app).<br/><br/>
+### [Destiny 2 Guessr](https://github.com/Yoannmont/Destiny-2-guessr): A web application dedicated to the universe and equipment of the Destiny 2 game, developed by Bungie. This project combines my passion for gaming with my skills in web development and data analysis.<br/><br/>.<br/><br/>
 ![d2g_preview](Destiny_2_Guessr_preview.png)
 ![AngularVision](exo_challenge.png)
 
